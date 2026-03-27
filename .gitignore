@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Databases
+chroma_db/
+
+# Datasets (Large Files)
+train-v2.0.json
+dev-v2.0.json
